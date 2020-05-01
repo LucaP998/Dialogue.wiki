@@ -1,3 +1,5 @@
+NOTE: read this if you want to change keys, or if you want to know more about the dialogue manager, otherwise you can skip this section of the wiki.
+
 The dialogue manager is a prefab containing various options about the dialogue, it also contains the graphic aspect of this dialogue system. This is the main part of this dialogue system, if you want dialogues in your game, put this prefab inside the canvas in your scene.
 
 ![Capture](https://user-images.githubusercontent.com/46990904/80806911-23dcb200-8bbc-11ea-924f-a32c5caf7cb0.PNG)
