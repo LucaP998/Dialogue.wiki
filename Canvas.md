@@ -1,4 +1,5 @@
 Here i will explain how to modify the appearence of your dialogue.
+
 IMPORTANT: if you want to change anything about the canvas, open the "Dialogue" prefab, don't change it in the scene!
 
 The first thing you need to do is place the "Dialogue" prefab inside the canvas.
