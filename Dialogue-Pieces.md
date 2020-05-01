@@ -1,6 +1,6 @@
 The dialogue piece is a part of the dialogue that is visualized on the canvas.
 
-Here i will explain how does a dialogue piece work, if you wish to know how to add it to a real dialogue, please look at the "Dialogue scriptable" section of this wiki.
+Here i will explain how a dialogue piece work, if you wish to know how to add it to a real dialogue, please look at the "Dialogue scriptable" section of this wiki.
 
 ![Capture](https://user-images.githubusercontent.com/46990904/80805480-7ae08800-8bb8-11ea-8097-2bf4b453b92d.PNG)
 
