@@ -29,7 +29,7 @@ Now let's take a look at each object in the hierarchy:
 
 -Name, by changing this you can choose how the character's name text will be displayed, it is possible to change various properties, such as font and font size.
  
--ButtonList, the choices' buttons are contained in this object, the number of buttons rappresents the maximum number of choices that you can add to your dialogue. By default the maximum number of choices is 4, as there are 4 buttons. If you want to add more choices, add a button to the button list by right clicking > UI > Button, after this remember to open the dialogue manager in the Dialogue object in the canvas, and in the Button list add a new element and select your newly created button.
+-ButtonList, the choices' buttons are contained in this object, the number of buttons rappresents the maximum number of choices that you can add to your dialogue. By default the maximum number of choices is 4, as there are 4 buttons. If you want to add more choices, add a button to the button list by right clicking on ButtonList > UI > Button, after this remember to open the dialogue manager in the Dialogue object in the canvas, and in the Button list add a new element and select your newly created button.
 
 -Background, this is an image that covers the scene completly, it's turned off by default, if you want to add a background, add a sprite to the Image component
 
