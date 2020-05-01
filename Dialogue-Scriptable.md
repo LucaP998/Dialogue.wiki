@@ -1,6 +1,6 @@
 The Dialogue scriptable contains the whole dialogue, including dialogue pieces, optional choices, and a mode.
 
-![Capture](https://user-images.githubusercontent.com/46990904/80806208-55547e00-8bba-11ea-9100-2e668367f1bc.PNG)
+![Capture](https://user-images.githubusercontent.com/46990904/80810098-635acc80-8bc3-11ea-9c51-6d7bbb2d4677.PNG)
 
 To add a dialogue piece, simply click on the "+" symbol on the top right.
 For more information about dialogue pieces please look at the "Dialoge pieces" section of this wiki.
