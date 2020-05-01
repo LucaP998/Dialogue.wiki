@@ -10,7 +10,7 @@ The main properties of the dialogue piece are:
 
 -Reaction, this will be the displayed reaction when the character talks, you can choose the reaction using the drop-down menu.
 
--Dialogue Text, this is what the character says, to modify font, size ecc. you have to modify the correct part of the canvas, for more information look at the "Canvas" section of this wiki.
+-Dialogue Text, this is what the character says, type in here to make your character talk. If you want to modify font, size ecc. you have to modify the correct part of the canvas, for more information look at the "Canvas" section of this wiki.
 
 -Sound, there are multiple sounds that are possible to set, the Letter's sound will be reproduced each time a new letter appears on screen, the field simply named "Sound" will reproduce a sound a single time when the dialogue piece starts, the BGM sound has not been implemented (and probably never will be).
 
