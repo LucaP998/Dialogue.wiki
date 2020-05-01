@@ -2,7 +2,9 @@ The actor is the character that will speak in the dialogue.
 The main properties are:
 
 -the name
+
 -voice pitch range, used to make each character's speech feel unique.
+
 -reactions, with a sprite for each reaction type
 
 ![Capture](https://user-images.githubusercontent.com/46990904/80804746-5edbe700-8bb6-11ea-9d4b-1237fab59ae5.PNG)
