@@ -9,7 +9,7 @@ This prefab contains both the manager and the visuals of the dialogue.
 
 Now let's take a look at each object in the hierarchy:
 
--Dialogue, this is the main prefab, an it contains the "Dialogue manager" script, to know more about it visit the "Dialogue Manager" section of this wiki.
+-Dialogue, this is the main prefab, and it contains the "Dialogue manager" script, to know more about it visit the "Dialogue Manager" section of this wiki.
 
 -View, this contains all the visual aspects of the dialogue, but you don't need to touch this.
 
