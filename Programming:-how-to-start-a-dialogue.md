@@ -2,7 +2,7 @@ NOTE:This is a little section for programmers, explaining how to make an in game
 
 The Dialogue manager uses the Singleton pattern.
 
-![Capture](https://user-images.githubusercontent.com/46990904/80811921-390b0e00-8bc7-11ea-84c4-903c4a9151d3.PNG)
+![Capture](https://user-images.githubusercontent.com/46990904/80812264-e0884080-8bc7-11ea-8352-64d2ee79bc63.PNG)
 
 The example above shows how to get the manager's reference, and by calling the StartDialogue method, you can pass the Dialogue you want to start.
 
